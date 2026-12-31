@@ -61,160 +61,123 @@ export function Header() {
         <Link
           to="/"
           aria-label="Atlas Couscous"
-          className="inline-flex items-center gap-2.5 whitespace-nowrap shrink-0"
+          className="relative inline-flex items-center pl-5 pr-2 py-1 whitespace-nowrap shrink-0"
         >
+          <span className="relative z-10">
+            <BrandMark tone="dark" />
+          </span>
           <svg
-            viewBox="0 0 32 32"
+            viewBox="0 0 248 44"
             fill="none"
             xmlns="http://www.w3.org/2000/svg"
+            preserveAspectRatio="xMinYMid meet"
             aria-hidden="true"
-            className="h-6 w-6 md:h-[26px] md:w-[26px] shrink-0"
+            className="pointer-events-none absolute -left-0.5 top-1/2 -translate-y-1/2 h-[42px] md:h-[46px] w-[calc(100%+6px)]"
           >
-            {/* Left arched wheat stalk */}
+            {/* Graceful continuous wheat stem curving beneath the wordmark and wrapping up around the A */}
             <path
-              d="M15.5 28.5C13.8 21.8 11.2 14.5 9.6 6.2"
-              stroke="#263E2B"
-              strokeWidth="1.25"
-              strokeLinecap="round"
-            />
-            <ellipse
-              cx="8.6"
-              cy="10.2"
-              rx="1.6"
-              ry="3.1"
-              transform="rotate(-38 8.6 10.2)"
-              fill="#E9C879"
-              stroke="#263E2B"
-              strokeWidth="0.9"
-            />
-            <ellipse
-              cx="12.6"
-              cy="9.2"
-              rx="1.5"
-              ry="2.9"
-              transform="rotate(24 12.6 9.2)"
-              fill="#E9C879"
-              stroke="#263E2B"
-              strokeWidth="0.9"
-            />
-            <ellipse
-              cx="9.8"
-              cy="15.3"
-              rx="1.65"
-              ry="3.2"
-              transform="rotate(-40 9.8 15.3)"
-              fill="#E9C879"
-              stroke="#263E2B"
-              strokeWidth="0.9"
-            />
-            <ellipse
-              cx="13.8"
-              cy="14.2"
-              rx="1.55"
-              ry="3"
-              transform="rotate(22 13.8 14.2)"
-              fill="#E9C879"
-              stroke="#263E2B"
-              strokeWidth="0.9"
-            />
-            <ellipse
-              cx="11.4"
-              cy="20.4"
-              rx="1.55"
-              ry="3"
-              transform="rotate(-42 11.4 20.4)"
-              fill="#E9C879"
-              stroke="#263E2B"
-              strokeWidth="0.9"
-            />
-            <ellipse
-              cx="15"
-              cy="19.3"
-              rx="1.45"
-              ry="2.75"
-              transform="rotate(20 15 19.3)"
-              fill="#E9C879"
-              stroke="#263E2B"
-              strokeWidth="0.9"
-            />
-
-            {/* Right arched wheat stalk */}
-            <path
-              d="M16.5 28.5C18.2 21.8 20.8 14.5 22.4 6.2"
-              stroke="#263E2B"
-              strokeWidth="1.25"
-              strokeLinecap="round"
-            />
-            <ellipse
-              cx="23.4"
-              cy="10.2"
-              rx="1.6"
-              ry="3.1"
-              transform="rotate(38 23.4 10.2)"
-              fill="#E9C879"
-              stroke="#263E2B"
-              strokeWidth="0.9"
-            />
-            <ellipse
-              cx="19.4"
-              cy="9.2"
-              rx="1.5"
-              ry="2.9"
-              transform="rotate(-24 19.4 9.2)"
-              fill="#E9C879"
-              stroke="#263E2B"
-              strokeWidth="0.9"
-            />
-            <ellipse
-              cx="22.2"
-              cy="15.3"
-              rx="1.65"
-              ry="3.2"
-              transform="rotate(40 22.2 15.3)"
-              fill="#E9C879"
-              stroke="#263E2B"
-              strokeWidth="0.9"
-            />
-            <ellipse
-              cx="18.2"
-              cy="14.2"
-              rx="1.55"
-              ry="3"
-              transform="rotate(-22 18.2 14.2)"
-              fill="#E9C879"
-              stroke="#263E2B"
-              strokeWidth="0.9"
-            />
-            <ellipse
-              cx="20.6"
-              cy="20.4"
-              rx="1.55"
-              ry="3"
-              transform="rotate(42 20.6 20.4)"
-              fill="#E9C879"
-              stroke="#263E2B"
-              strokeWidth="0.9"
-            />
-            <ellipse
-              cx="17"
-              cy="19.3"
-              rx="1.45"
-              ry="2.75"
-              transform="rotate(-20 17 19.3)"
-              fill="#E9C879"
-              stroke="#263E2B"
-              strokeWidth="0.9"
-            />
-
-            {/* Top delicate awns */}
-            <path
-              d="M9.6 6.2L8.4 2.8M22.4 6.2L23.6 2.8"
+              d="M214 35.5C154 39.5 76 38.5 27 33.5C10.5 31.8 4.2 21.8 11.6 11.2C16.2 4.8 25.5 3.6 34.5 5.4"
               stroke="#263E2B"
               strokeWidth="1.05"
               strokeLinecap="round"
             />
+            {/* Secondary delicate awn flowing past the curve above A */}
+            <path
+              d="M34.5 5.4C39.2 6.3 43.2 7.2 46.5 6.8"
+              stroke="#263E2B"
+              strokeWidth="0.8"
+              strokeLinecap="round"
+            />
+            <path
+              d="M26.8 4.4C30.8 2.8 34.8 2.2 38.5 2.4"
+              stroke="#263E2B"
+              strokeWidth="0.7"
+              strokeLinecap="round"
+            />
+
+            {/* Pointed teardrop wheat grains along the wrapping arc, gently kissing the lettering */}
+            {/* Pair 1 (lower left curve) */}
+            <path
+              d="M15.8 30.8C12.2 30.2 9.4 27.6 8.6 24.8C11.6 25.6 14.4 27.8 15.8 30.8Z"
+              fill="#E9C879"
+              stroke="#263E2B"
+              strokeWidth="0.75"
+              strokeLinejoin="round"
+            />
+            <path
+              d="M16.4 30.6C16.8 27.4 18.6 24.8 21.4 23.6C21 26.6 19.2 29.2 16.4 30.6Z"
+              fill="#E9C879"
+              stroke="#263E2B"
+              strokeWidth="0.75"
+              strokeLinejoin="round"
+            />
+
+            {/* Pair 2 (mid-left hugging A) */}
+            <path
+              d="M8.8 22.8C5.4 21.2 3.8 18.1 3.8 15.2C6.6 16.8 8.4 19.5 8.8 22.8Z"
+              fill="#E9C879"
+              stroke="#263E2B"
+              strokeWidth="0.75"
+              strokeLinejoin="round"
+            />
+            <path
+              d="M9.6 22.2C10.8 19.1 13.3 16.9 16.3 16.4C15.1 19.3 12.6 21.6 9.6 22.2Z"
+              fill="#E9C879"
+              stroke="#263E2B"
+              strokeWidth="0.75"
+              strokeLinejoin="round"
+            />
+
+            {/* Pair 3 (upper-left arc) */}
+            <path
+              d="M9.5 14.1C6.8 11.7 6.3 8.2 7.4 5.5C9.5 7.9 10.2 11.0 9.5 14.1Z"
+              fill="#E9C879"
+              stroke="#263E2B"
+              strokeWidth="0.75"
+              strokeLinejoin="round"
+            />
+            <path
+              d="M10.4 13.6C12.7 11.1 16.0 9.7 19.0 10.1C16.8 12.6 13.5 13.9 10.4 13.6Z"
+              fill="#E9C879"
+              stroke="#263E2B"
+              strokeWidth="0.75"
+              strokeLinejoin="round"
+            />
+
+            {/* Pair 4 (crown curving softly over A-T) */}
+            <path
+              d="M17.2 7.2C16.2 4.3 17.5 1.8 19.8 0.9C20.5 3.6 19.5 6.0 17.2 7.2Z"
+              fill="#E9C879"
+              stroke="#263E2B"
+              strokeWidth="0.75"
+              strokeLinejoin="round"
+            />
+            <path
+              d="M18.2 7.2C21.2 5.9 24.4 5.8 27.1 7.2C24.1 8.5 21.0 8.5 18.2 7.2Z"
+              fill="#E9C879"
+              stroke="#263E2B"
+              strokeWidth="0.75"
+              strokeLinejoin="round"
+            />
+
+            {/* Delicate terminal wheat grain touching the top curve */}
+            <path
+              d="M27.6 5.0C29.8 3.2 32.8 3.2 35.1 4.9C32.7 6.5 29.9 6.6 27.6 5.0Z"
+              fill="#E9C879"
+              stroke="#263E2B"
+              strokeWidth="0.75"
+              strokeLinejoin="round"
+            />
+
+            {/* Subtle golden accent grains along the baseline tail beneath the wordmark */}
+            <path
+              d="M36.5 34.5C39.2 32.6 42.6 32.8 45.0 34.8C42.4 36.4 39.2 36.3 36.5 34.5Z"
+              fill="#E9C879"
+              stroke="#263E2B"
+              strokeWidth="0.7"
+              strokeLinejoin="round"
+            />
           </svg>
-          <BrandMark tone="dark" />
         </Link>
 
         {/* Desktop navigation */}
