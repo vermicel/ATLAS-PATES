@@ -1,0 +1,414 @@
+{
+  "brand": {
+    "name": "ATLAS COUSCOUS",
+    "tagline": "Fabrication industrielle de pâtes alimentaires et de couscous"
+  },
+  "common": {
+    "pending": "À compléter",
+    "pendingConfirmation": "Référence catalogue proposée — disponibilité à confirmer",
+    "pendingLabel": "Information officielle en attente",
+    "viewAll": "Voir tout",
+    "learnMore": "En savoir plus",
+    "discoverMore": "Découvrir notre entreprise",
+    "backToProducts": "Retour au catalogue",
+    "backToRecipes": "Retour aux recettes",
+    "backToTop": "Haut de page",
+    "required": "Champ obligatoire",
+    "exploreCollection": "Explorer la collection",
+    "viewProduct": "Voir le produit",
+    "viewRecipe": "Voir la recette",
+    "requestInfo": "Demander des informations",
+    "menuOpen": "Ouvrir le menu",
+    "menuClose": "Fermer le menu",
+    "skipToContent": "Aller au contenu principal"
+  },
+  "nav": {
+    "home": "Accueil",
+    "about": "À propos",
+    "products": "Produits",
+    "allProducts": "Catalogue complet",
+    "pasta": "Collection Pâtes",
+    "couscous": "Collection Couscous",
+    "company": "Entreprise",
+    "factory": "Usine & Production",
+    "quality": "Qualité & Sécurité",
+    "recipes": "Recettes",
+    "distributors": "Distributeurs",
+    "contact": "Contact"
+  },
+  "hero": {
+    "kicker": "Industrie agroalimentaire · Pâtes et couscous",
+    "headline": "La qualité qui rassemble autour de chaque table.",
+    "subheadline": "Atlas Couscous conçoit une offre structurée de pâtes alimentaires et de couscous destinée aux ménages, aux distributeurs et aux partenaires professionnels.",
+    "primaryCta": "Explorer les produits",
+    "secondaryCta": "Découvrir notre entreprise"
+  },
+  "home": {
+    "intro": {
+      "kicker": "Présentation de l'entreprise",
+      "title": "Une vocation industrielle dédiée aux essentiels céréaliers.",
+      "body": "Atlas Couscous concentre son activité sur la fabrication de pâtes alimentaires et de couscous. Ce site présente la structure de notre catalogue, nos procédés de production, notre démarche qualité et nos opportunités de partenariat commercial.",
+      "note": "Les informations historiques, la localisation du site de production et les chiffres clés seront intégrés dès validation officielle.",
+      "cta": "Découvrir notre entreprise"
+    },
+    "categories": {
+      "kicker": "Nos univers produits",
+      "title": "Deux collections complémentaires",
+      "subtitle": "Une gamme pensée pour répondre aux usages du quotidien comme aux exigences de la distribution."
+    },
+    "featured": {
+      "kicker": "Sélection catalogue",
+      "title": "Produits mis en avant",
+      "subtitle": "Aperçu de notre architecture catalogue conçue pour accueillir environ treize variétés de pâtes alimentaires et plusieurs calibres de couscous.",
+      "viewAllCta": "Consulter le catalogue complet"
+    },
+    "pillars": {
+      "kicker": "Nos engagements",
+      "title": "Pourquoi choisir Atlas Couscous",
+      "subtitle": "Quatre axes structurants présentant notre positionnement fabricant. Les indicateurs chiffrés et preuves vérifiées peuvent être ajoutés ici.",
+      "items": [
+        {
+          "number": "01",
+          "title": "Qualité des produits",
+          "body": "Sélection rigoureuse des matières premières et respect des caractéristiques recherchées pour chaque format de pâte et de couscous."
+        },
+        {
+          "number": "02",
+          "title": "Expertise de fabrication",
+          "body": "Organisation industrielle dédiée aux produits secs céréaliers, couvrant la mise en forme, le séchage et le conditionnement."
+        },
+        {
+          "number": "03",
+          "title": "Régularité de production",
+          "body": "Suivi structuré des lots afin de rechercher une tenue constante d'une fabrication à l'autre. Détails techniques à compléter."
+        },
+        {
+          "number": "04",
+          "title": "Partenariats durables",
+          "body": "Approche commerciale ouverte aux grossistes, distributeurs et acheteurs professionnels souhaitant bâtir une relation sur le long terme."
+        }
+      ]
+    },
+    "factory": {
+      "kicker": "Outil industriel",
+      "title": "Usine & Production",
+      "body": "Nos installations sont conçues autour de flux maîtrisés : réception des matières premières, fabrication des pâtes et du couscous, stabilisation et conditionnement. Les capacités, équipements et visuels officiels de l'usine seront intégrés à cette section.",
+      "highlights": [
+        "Infrastructures de fabrication dédiées",
+        "Procédés industriels encadrés",
+        "Parc machines et technologies de production",
+        "Lignes de conditionnement adaptables"
+      ],
+      "cta": "Découvrir notre usine"
+    },
+    "quality": {
+      "kicker": "Maîtrise sanitaire",
+      "title": "Qualité & Sécurité alimentaire",
+      "body": "La sécurité des denrées et la conformité des produits structurent chaque étape de travail, de la réception des grains jusqu'au départ des lots.",
+      "items": [
+        "Sélection des matières premières",
+        "Contrôle qualité en cours de production",
+        "Procédures d'hygiène industrielle",
+        "Sécurité alimentaire et maîtrise des risques",
+        "Traçabilité des lots",
+        "Certifications (uniquement après vérification officielle)"
+      ],
+      "cta": "Voir notre démarche qualité"
+    },
+    "recipes": {
+      "kicker": "Inspiration culinaire",
+      "title": "Recettes & Inspiration",
+      "subtitle": "Idées de préparation mettant en valeur nos gammes de pâtes et de couscous autour de saveurs méditerranéennes.",
+      "viewAllCta": "Toutes les recettes"
+    },
+    "partnership": {
+      "kicker": "Partenariats B2B",
+      "title": "Construisons ensemble des partenariats durables.",
+      "body": "Vous représentez un réseau de distribution, un commerce de gros ou un acheteur à l'export ? Échangez avec notre équipe commerciale sur votre projet.",
+      "items": [
+        "Opportunités de distribution",
+        "Partenariats de vente en gros",
+        "Demandes export et grands comptes"
+      ],
+      "primaryCta": "Devenir distributeur",
+      "secondaryCta": "Nous contacter"
+    }
+  },
+  "about": {
+    "metaTitle": "À propos — Atlas Couscous",
+    "metaDescription": "Découvrez l'identité, la mission industrielle et la gouvernance d'Atlas Couscous, fabricant de pâtes alimentaires et de couscous.",
+    "kicker": "Notre entreprise",
+    "title": "À propos d'Atlas Couscous",
+    "lead": "Atlas Couscous est une entreprise de l'industrie agroalimentaire dédiée à la production de pâtes alimentaires et de couscous.",
+    "sections": {
+      "identityTitle": "Identité industrielle",
+      "identityBody": "Ce site présente la structure institutionnelle de la société et son offre commerciale. Les éléments relatifs à la date de création, à l'historique, à la localisation exacte et à l'équipe dirigeante sont volontairement laissés à compléter afin de garantir une information strictement exacte.",
+      "focusTitle": "Cœur de métier",
+      "focusBody": "Notre activité s'articule autour de deux familles complémentaires : les pâtes sèches (macaroni, vermicelle et autres formats) et les gammes de couscous déclinées en plusieurs granulométries et conditionnements."
+    },
+    "factsTitle": "Fiche d'identité (informations à compléter)",
+    "facts": [
+      { "label": "Raison sociale", "value": "Atlas Couscous" },
+      { "label": "Secteur d'activité", "value": "Industrie agroalimentaire — pâtes et couscous" },
+      { "label": "Date de création", "value": "À compléter" },
+      { "label": "Implantation du site", "value": "À compléter" },
+      { "label": "Capacité de production", "value": "À compléter" },
+      { "label": "Effectifs", "value": "À compléter" },
+      { "label": "Marchés / Export", "value": "À compléter" }
+    ],
+    "ctaTitle": "Découvrir notre outil industriel",
+    "ctaBody": "Parcourez les grandes étapes de fabrication et les procédures de contrôle mises en place.",
+    "ctaButton": "Usine & Production"
+  },
+  "productsPage": {
+    "metaTitle": "Catalogue Produits — Atlas Couscous",
+    "metaDescription": "Explorez le catalogue complet des pâtes alimentaires et couscous Atlas Couscous avec filtres par catégorie et recherche.",
+    "kicker": "Catalogue",
+    "title": "Nos produits",
+    "subtitle": "Parcourez l'ensemble des références structurées pour les gammes de pâtes alimentaires et de couscous. Les visuels officiels, ingrédients, valeurs nutritionnelles et codes-barres seront intégrés dès confirmation.",
+    "searchPlaceholder": "Rechercher un produit...",
+    "filterAll": "Tous",
+    "filterPasta": "Pâtes alimentaires",
+    "filterCouscous": "Couscous",
+    "resultsCount": "référence(s) affichée(s)",
+    "noResultsTitle": "Aucun produit ne correspond à votre recherche",
+    "noResultsBody": "Modifiez vos mots-clés ou réinitialisez les filtres pour afficher l'ensemble du catalogue.",
+    "resetFilters": "Réinitialiser les filtres",
+    "disclaimer": "Les références présentées ci-dessous constituent une structure catalogue évolutive dans l'attente de la liste définitive des produits commercialisés et de leurs fiches techniques officielles."
+  },
+  "pastaPage": {
+    "metaTitle": "Collection Pâtes — Atlas Couscous",
+    "metaDescription": "Découvrez la collection de pâtes alimentaires Atlas Couscous : macaroni, vermicelle, spaghetti, penne, fusilli et autres formats.",
+    "kicker": "Gamme Pâtes",
+    "title": "Collection Pâtes alimentaires",
+    "subtitle": "Une architecture pensée pour présenter environ treize variétés de pâtes sèches, allant des grands classiques familiaux aux formats courts et longs.",
+    "overviewTitle": "Des formats adaptés à tous les usages culinaires",
+    "overviewBody": "La collection couvre notamment les macaronis, vermicelles, spaghettis, pennes et fusillis, ainsi que d'autres formes proposées en catalogue. Les formats définitifs et leurs conditionnements seront confirmés par l'entreprise."
+  },
+  "couscousPage": {
+    "metaTitle": "Collection Couscous — Atlas Couscous",
+    "metaDescription": "Découvrez la collection de couscous Atlas Couscous : différentes variétés, granulométries et formats de conditionnement.",
+    "kicker": "Gamme Couscous",
+    "title": "Collection Couscous",
+    "subtitle": "Différentes variétés, granulométries et options de conditionnement structurées pour les marchés de détail et professionnels.",
+    "overviewTitle": "Granulométries et profils céréaliers",
+    "overviewBody": "Chaque fiche produit est prête à accueillir la granulométrie exacte, les ingrédients, les conseils de préparation à la vapeur et les formats d'emballage officiels."
+  },
+  "productDetail": {
+    "categoryLabel": "Catégorie",
+    "subCategoryLabel": "Type",
+    "referenceLabel": "Référence produit",
+    "barcodeLabel": "Code-barres",
+    "specsTitle": "Informations produit & fiche technique",
+    "specs": {
+      "grainOrCut": "Granulométrie / Coupe",
+      "ingredients": "Ingrédients",
+      "nutrition": "Valeurs nutritionnelles",
+      "packaging": "Formats de conditionnement",
+      "cooking": "Conseils de cuisson",
+      "storage": "Conditions de conservation",
+      "reference": "Référence interne",
+      "barcode": "Code-barres (EAN)"
+    },
+    "enquiryTitle": "Intéressé par cette référence ?",
+    "enquiryBody": "Contactez notre équipe commerciale pour obtenir la fiche technique officielle, les formats disponibles et les conditions tarifaires.",
+    "relatedTitle": "Autres produits de la même gamme",
+    "packagingNote": "Visuel éditorial d'illustration. Les photographies officielles des emballages Atlas Couscous seront intégrées via Cloudinary sans aucune modification."
+  },
+  "factoryPage": {
+    "metaTitle": "Usine & Production — Atlas Couscous",
+    "metaDescription": "Présentation des installations industrielles, procédés de fabrication, équipements et conditionnement chez Atlas Couscous.",
+    "kicker": "Savoir-faire industriel",
+    "title": "Usine & Production",
+    "subtitle": "Une présentation structurée des différentes étapes de fabrication de nos pâtes alimentaires et couscous.",
+    "introTitle": "Infrastructures dédiées à la production agroalimentaire",
+    "introBody": "Cette page a vocation à présenter le site de production, l'organisation des ateliers, le parc machines et les capacités industrielles d'Atlas Couscous. Les données chiffrées et photographies officielles seront ajoutées dès transmission.",
+    "processTitle": "Les grandes étapes du procédé",
+    "steps": [
+      {
+        "number": "01",
+        "title": "Réception et sélection",
+        "body": "Réception des lots de matières premières, vérification documentaire et stockage dans des conditions adaptées."
+      },
+      {
+        "number": "02",
+        "title": "Dosage et préparation",
+        "body": "Assemblage maîtrisé des ingrédients selon les cahiers des charges de chaque famille de pâtes ou de couscous."
+      },
+      {
+        "number": "03",
+        "title": "Mise en forme ou roulage",
+        "body": "Extrusion des différentes formes de pâtes et agglomération/calibrage pour les variétés de couscous."
+      },
+      {
+        "number": "04",
+        "title": "Séchage et stabilisation",
+        "body": "Conduite des cycles de séchage afin de garantir la conservation et la tenue des produits secs."
+      },
+      {
+        "number": "05",
+        "title": "Conditionnement et logistique",
+        "body": "Ensachage, contrôle des poids, marquage de traçabilité et préparation des palettes pour l'expédition."
+      }
+    ],
+    "specsTitle": "Données techniques du site (à compléter)",
+    "specs": [
+      { "label": "Localisation de l'usine", "value": "À compléter" },
+      { "label": "Surface industrielle", "value": "À compléter" },
+      { "label": "Lignes de pâtes", "value": "À compléter" },
+      { "label": "Lignes de couscous", "value": "À compléter" },
+      { "label": "Capacité annuelle", "value": "À compléter" },
+      { "label": "Formats de conditionnement", "value": "À compléter" }
+    ]
+  },
+  "qualityPage": {
+    "metaTitle": "Qualité & Sécurité alimentaire — Atlas Couscous",
+    "metaDescription": "Découvrez la démarche qualité, l'hygiène industrielle, la traçabilité et le cadre de contrôle d'Atlas Couscous.",
+    "kicker": "Exigence & Conformité",
+    "title": "Qualité & Sécurité alimentaire",
+    "subtitle": "Un cadre de contrôle couvrant la sélection des matières premières, l'hygiène des ateliers, la sécurité alimentaire et la traçabilité des lots.",
+    "pillars": [
+      {
+        "number": "01",
+        "title": "Sélection des matières premières",
+        "body": "Définition des critères d'acceptation et vérification des livraisons avant intégration en production. Spécifications exactes à compléter."
+      },
+      {
+        "number": "02",
+        "title": "Contrôle qualité",
+        "body": "Prélèvements et vérifications physiques, visuelles et documentaires aux points clés du procédé. Protocoles officiels à compléter."
+      },
+      {
+        "number": "03",
+        "title": "Procédures d'hygiène",
+        "body": "Plans de nettoyage, bonnes pratiques de fabrication et maîtrise de l'environnement de production."
+      },
+      {
+        "number": "04",
+        "title": "Sécurité alimentaire",
+        "body": "Prévention des risques liés à la transformation et au conditionnement des produits céréaliers secs."
+      },
+      {
+        "number": "05",
+        "title": "Traçabilité des produits",
+        "body": "Suivi des numéros de lot de la matière première jusqu'à l'expédition des produits finis."
+      }
+    ],
+    "certsTitle": "Certifications et normes",
+    "certsBody": "Conformément à notre exigence de transparence, aucune certification n'est affichée tant qu'elle n'a pas été officiellement transmise et vérifiée.",
+    "certsSlots": [
+      { "title": "Certification qualité", "status": "En attente de justificatif officiel" },
+      { "title": "Certification sécurité alimentaire", "status": "En attente de justificatif officiel" },
+      { "title": "Agréments réglementaires", "status": "En attente de justificatif officiel" }
+    ]
+  },
+  "recipesPage": {
+    "metaTitle": "Recettes & Inspiration — Atlas Couscous",
+    "metaDescription": "Idées de recettes méditerranéennes à base de pâtes alimentaires et de couscous pour inspirer vos tables.",
+    "kicker": "Cuisine & Inspiration",
+    "title": "Recettes & Inspiration",
+    "subtitle": "Des préparations simples et soignées autour du couscous et des pâtes alimentaires.",
+    "filterAll": "Toutes les recettes",
+    "filterPasta": "Pâtes",
+    "filterCouscous": "Couscous",
+    "prepLabel": "Préparation",
+    "cookLabel": "Cuisson",
+    "servingsLabel": "Portions",
+    "ingredientsTitle": "Ingrédients",
+    "stepsTitle": "Préparation",
+    "pairedProductTitle": "Produit associé dans le catalogue"
+  },
+  "distributorsPage": {
+    "metaTitle": "Devenir Distributeur — Atlas Couscous",
+    "metaDescription": "Rejoignez le réseau de distribution Atlas Couscous. Demandes de partenariat grossiste, distribution et export.",
+    "kicker": "Développement commercial",
+    "title": "Devenir distributeur",
+    "subtitle": "Développez votre offre de pâtes alimentaires et de couscous avec un fabricant dédié aux partenariats durables.",
+    "benefitsTitle": "Opportunités de collaboration",
+    "benefits": [
+      {
+        "number": "01",
+        "title": "Distribution régionale et nationale",
+        "body": "Étude de partenariats pour la mise en marché de nos gammes auprès de vos réseaux de vente."
+      },
+      {
+        "number": "02",
+        "title": "Vente en gros",
+        "body": "Offre structurée pour les grossistes, centrales d'achat et opérateurs de la restauration."
+      },
+      {
+        "number": "03",
+        "title": "Export et marchés internationaux",
+        "body": "Échange sur les conditions logistiques, documentaires et réglementaires selon votre pays de destination."
+      }
+    ],
+    "formTitle": "Formulaire de demande partenaire"
+  },
+  "contactPage": {
+    "metaTitle": "Contact — Atlas Couscous",
+    "metaDescription": "Contactez Atlas Couscous pour toute demande d'information, fiche produit ou collaboration commerciale.",
+    "kicker": "Nous joindre",
+    "title": "Contactez-nous",
+    "subtitle": "Notre équipe reste à votre écoute pour toute question relative à notre entreprise, à notre catalogue ou à vos projets professionnels.",
+    "infoTitle": "Coordonnées officielles (à compléter)",
+    "addressLabel": "Adresse",
+    "phoneLabel": "Téléphone",
+    "emailLabel": "E-mail",
+    "hoursLabel": "Horaires",
+    "formTitle": "Envoyer un message"
+  },
+  "forms": {
+    "fullName": "Nom complet",
+    "email": "Adresse e-mail",
+    "phone": "Téléphone",
+    "subject": "Objet",
+    "message": "Message",
+    "companyName": "Nom de l'entreprise",
+    "contactPerson": "Personne à contacter",
+    "country": "Pays",
+    "businessType": "Type d'activité",
+    "businessTypes": {
+      "placeholder": "Sélectionner une option",
+      "distributor": "Distributeur",
+      "wholesaler": "Grossiste",
+      "retailer": "Enseigne / Détaillant",
+      "importer": "Importateur / Exportateur",
+      "foodservice": "Restauration / Collectivités",
+      "other": "Autre activité"
+    },
+    "submitContact": "Préparer l'envoi du message",
+    "submitDistributor": "Préparer la demande partenaire",
+    "integrationNoticeTitle": "Point d'intégration formulaire prêt",
+    "integrationNoticeBody": "Aucun service d'envoi externe n'est encore connecté à ce site statique. Le formulaire valide toutes vos saisies ; renseignez l'URL du service retenu dans src/config/site.ts pour activer la réception réelle des messages.",
+    "validation": {
+      "required": "Ce champ est requis.",
+      "email": "Veuillez saisir une adresse e-mail valide.",
+      "minMessage": "Veuillez préciser votre demande (au moins 10 caractères)."
+    },
+    "status": {
+      "pendingBackendTitle": "Validation réussie — envoi non activé",
+      "pendingBackendBody": "Toutes les informations sont valides, mais aucun serveur de messagerie n'est configuré pour transmettre réellement ce formulaire. Une fois l'endpoint configuré dans src/config/site.ts, les envois fonctionneront automatiquement.",
+      "successTitle": "Message envoyé",
+      "successBody": "Votre demande a bien été transmise. Merci de nous avoir contactés.",
+      "errorTitle": "Échec de l'envoi",
+      "errorBody": "Une erreur est survenue lors de l'envoi. Veuillez réessayer ultérieurement."
+    }
+  },
+  "privacyPage": {
+    "metaTitle": "Politique de confidentialité — Atlas Couscous",
+    "metaDescription": "Informations relatives à la protection des données personnelles pour le site Atlas Couscous.",
+    "kicker": "Mentions légales",
+    "title": "Politique de confidentialité",
+    "body": "Ce modèle de politique de confidentialité devra être complété avec l'identité juridique exacte d'Atlas Couscous, l'adresse du responsable de traitement, la durée de conservation des messages issus des formulaires et les droits applicables selon la réglementation locale."
+  },
+  "footer": {
+    "description": "Fabrication industrielle de pâtes alimentaires et de couscous. Catalogue produits, qualité et partenariats professionnels.",
+    "navigation": "Navigation",
+    "collections": "Collections",
+    "contact": "Contact",
+    "followUs": "Réseaux sociaux",
+    "socialPending": "Liens officiels à compléter",
+    "privacy": "Politique de confidentialité",
+    "rights": "Tous droits réservés."
+  }
+}

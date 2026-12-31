@@ -1,0 +1,67 @@
+@import "tailwindcss";
+
+@theme {
+  --color-olive: #263E2B;
+  --color-olive-deep: #1B2D1F;
+  --color-olive-muted: #3A5440;
+  --color-wheat: #E9C879;
+  --color-wheat-deep: #B59240;
+  --color-wheat-ink: #6D541D;
+  --color-cream: #F8F5ED;
+  --color-cream-deep: #EFEAE0;
+  --color-line: #DDD6C7;
+  --color-ink: #1F2420;
+  --color-ink-muted: #525B54;
+
+  --font-display: "Playfair Display", Georgia, Cambria, "Times New Roman", serif;
+  --font-sans: "DM Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    font-family: var(--font-sans);
+    background-color: #F8F5ED;
+    color: #1F2420;
+    overflow-x: hidden;
+  }
+
+  body {
+    overflow-x: hidden;
+    text-rendering: optimizeLegibility;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  h1, h2, h3, .font-serif-editorial {
+    font-family: var(--font-display);
+    text-wrap: balance;
+  }
+}
+
+/* Gentle reveal animation that respects prefers-reduced-motion */
+@media (prefers-reduced-motion: no-preference) {
+  .animate-fade-up {
+    animation: atlasFadeUp 0.55s cubic-bezier(0.16, 1, 0.3, 1) both;
+  }
+}
+
+@keyframes atlasFadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(14px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Focus visibility for keyboard accessibility */
+:focus-visible {
+  outline: 2px solid #263E2B;
+  outline-offset: 2px;
+}
+
+.dark-surface :focus-visible {
+  outline-color: #E9C879;
+}

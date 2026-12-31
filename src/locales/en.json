@@ -1,0 +1,414 @@
+{
+  "brand": {
+    "name": "ATLAS COUSCOUS",
+    "tagline": "Industrial pasta and couscous manufacturing"
+  },
+  "common": {
+    "pending": "To be provided",
+    "pendingConfirmation": "Proposed catalogue entry — availability to be confirmed",
+    "pendingLabel": "Official company data pending",
+    "viewAll": "View all",
+    "learnMore": "Learn more",
+    "discoverMore": "Discover our company",
+    "backToProducts": "Back to catalogue",
+    "backToRecipes": "Back to recipes",
+    "backToTop": "Back to top",
+    "required": "Required field",
+    "exploreCollection": "Explore collection",
+    "viewProduct": "View product",
+    "viewRecipe": "View recipe",
+    "requestInfo": "Request information",
+    "menuOpen": "Open menu",
+    "menuClose": "Close menu",
+    "skipToContent": "Skip to main content"
+  },
+  "nav": {
+    "home": "Home",
+    "about": "About Us",
+    "products": "Products",
+    "allProducts": "Full Catalogue",
+    "pasta": "Pasta Collection",
+    "couscous": "Couscous Collection",
+    "company": "Company",
+    "factory": "Factory & Production",
+    "quality": "Quality & Food Safety",
+    "recipes": "Recipes",
+    "distributors": "Distributors",
+    "contact": "Contact"
+  },
+  "hero": {
+    "kicker": "Food manufacturing · Pasta and couscous",
+    "headline": "Quality That Brings Every Table Together.",
+    "subheadline": "Atlas Couscous manufactures structured lines of pasta and couscous designed for households, distributors, and commercial food partners.",
+    "primaryCta": "Explore Products",
+    "secondaryCta": "Discover Our Company"
+  },
+  "home": {
+    "intro": {
+      "kicker": "Company overview",
+      "title": "An industrial focus dedicated to cereal essentials.",
+      "body": "Atlas Couscous concentrates on the production of pasta and couscous. This corporate website presents our product architecture, manufacturing processes, quality framework, and commercial partnership opportunities.",
+      "note": "Historical milestones, facility location, and verified corporate figures will be published once officially confirmed.",
+      "cta": "Discover more"
+    },
+    "categories": {
+      "kicker": "Product divisions",
+      "title": "Two complementary collections",
+      "subtitle": "A structured range engineered for everyday cooking and large-scale distribution."
+    },
+    "featured": {
+      "kicker": "Catalogue preview",
+      "title": "Featured Products",
+      "subtitle": "A preview of our catalogue framework designed to accommodate approximately thirteen pasta varieties and multiple couscous grain sizes.",
+      "viewAllCta": "Browse full catalogue"
+    },
+    "pillars": {
+      "kicker": "Our standards",
+      "title": "Why Choose Atlas Couscous",
+      "subtitle": "Four core pillars representing our manufacturing approach. Verified metrics and evidence can be added once approved.",
+      "items": [
+        {
+          "number": "01",
+          "title": "Product quality",
+          "body": "Careful selection of raw materials and disciplined focus on the expected texture and appearance of every pasta and couscous format."
+        },
+        {
+          "number": "02",
+          "title": "Manufacturing expertise",
+          "body": "Industrial operations focused on dry cereal foods, spanning forming, drying, stabilization, and packaging."
+        },
+        {
+          "number": "03",
+          "title": "Production consistency",
+          "body": "Structured batch monitoring aimed at dependable consistency across production runs. Technical parameters to be provided."
+        },
+        {
+          "number": "04",
+          "title": "Business partnerships",
+          "body": "A commercial approach built for wholesalers, distributors, and professional buyers seeking long-term supply relationships."
+        }
+      ]
+    },
+    "factory": {
+      "kicker": "Industrial operations",
+      "title": "Factory & Production",
+      "body": "Our production environment is organized around controlled workflows: raw material intake, pasta and couscous manufacturing, stabilization, and packaging. Verified facility metrics, equipment lists, and official plant photography will populate this section.",
+      "highlights": [
+        "Dedicated manufacturing facilities",
+        "Structured production workflows",
+        "Industrial machinery and technology",
+        "Adaptable packaging lines"
+      ],
+      "cta": "Discover Our Factory"
+    },
+    "quality": {
+      "kicker": "Food safety discipline",
+      "title": "Quality & Food Safety",
+      "body": "Product safety and compliance guide every stage of operations, from incoming grain inspection to finished batch dispatch.",
+      "items": [
+        "Raw material selection",
+        "In-process quality control",
+        "Industrial hygiene procedures",
+        "Food safety risk management",
+        "Lot traceability",
+        "Certifications (displayed only once officially verified)"
+      ],
+      "cta": "View Quality Framework"
+    },
+    "recipes": {
+      "kicker": "Culinary inspiration",
+      "title": "Recipes & Inspiration",
+      "subtitle": "Editorial recipe concepts highlighting pasta and couscous varieties with Mediterranean ingredients.",
+      "viewAllCta": "View all recipes"
+    },
+    "partnership": {
+      "kicker": "B2B partnerships",
+      "title": "Let's Build Stronger Partnerships.",
+      "body": "Representing a distribution network, wholesale group, or export buyer? Connect with our commercial team to discuss collaboration opportunities.",
+      "items": [
+        "Distributor opportunities",
+        "Wholesale partnerships",
+        "Export and key-account enquiries"
+      ],
+      "primaryCta": "Become a Distributor",
+      "secondaryCta": "Contact Us"
+    }
+  },
+  "about": {
+    "metaTitle": "About Us — Atlas Couscous",
+    "metaDescription": "Learn about the industrial identity, manufacturing focus, and corporate profile of Atlas Couscous.",
+    "kicker": "Our company",
+    "title": "About Atlas Couscous",
+    "lead": "Atlas Couscous is a food manufacturing company specializing in the production of pasta and couscous.",
+    "sections": {
+      "identityTitle": "Industrial identity",
+      "identityBody": "This website outlines the corporate structure and commercial offering of the company. Founding date, historical background, exact facility address, and leadership details are intentionally left editable so that only verified information is ever published.",
+      "focusTitle": "Manufacturing focus",
+      "focusBody": "Operations center on two complementary dry-goods families: pasta varieties (macaroni, vermicelli, and additional shapes) and couscous lines spanning multiple grain sizes and packaging formats."
+    },
+    "factsTitle": "Corporate profile (details to be provided)",
+    "facts": [
+      { "label": "Company name", "value": "Atlas Couscous" },
+      { "label": "Industry", "value": "Food manufacturing — pasta and couscous" },
+      { "label": "Founded", "value": "To be provided" },
+      { "label": "Facility location", "value": "To be provided" },
+      { "label": "Production capacity", "value": "To be provided" },
+      { "label": "Team size", "value": "To be provided" },
+      { "label": "Export markets", "value": "To be provided" }
+    ],
+    "ctaTitle": "Explore our production environment",
+    "ctaBody": "Review the core manufacturing stages and quality control framework.",
+    "ctaButton": "Factory & Production"
+  },
+  "productsPage": {
+    "metaTitle": "Product Catalogue — Atlas Couscous",
+    "metaDescription": "Browse the complete Atlas Couscous pasta and couscous catalogue with category filters and instant search.",
+    "kicker": "Catalogue",
+    "title": "Our Products",
+    "subtitle": "Explore the structured entries for our pasta and couscous ranges. Official packaging photography, ingredients, nutritional panels, and barcodes will be inserted once confirmed.",
+    "searchPlaceholder": "Search products...",
+    "filterAll": "All",
+    "filterPasta": "Pasta",
+    "filterCouscous": "Couscous",
+    "resultsCount": "product(s) shown",
+    "noResultsTitle": "No products match your search",
+    "noResultsBody": "Adjust your search terms or reset the filters to view the full catalogue.",
+    "resetFilters": "Reset filters",
+    "disclaimer": "The entries listed below represent a scalable catalogue structure pending official confirmation of active SKUs and technical specifications."
+  },
+  "pastaPage": {
+    "metaTitle": "Pasta Collection — Atlas Couscous",
+    "metaDescription": "Discover the Atlas Couscous pasta collection: macaroni, vermicelli, spaghetti, penne, fusilli, and other varieties.",
+    "kicker": "Pasta division",
+    "title": "Pasta Collection",
+    "subtitle": "A structured showcase designed to accommodate approximately thirteen dry pasta varieties, from household staples to short and long cuts.",
+    "overviewTitle": "Formats designed for everyday and professional kitchens",
+    "overviewBody": "Proposed entries cover macaroni, vermicelli, spaghetti, penne, fusilli, and additional classic shapes. Final product availability and packaging formats will be confirmed by the company."
+  },
+  "couscousPage": {
+    "metaTitle": "Couscous Collection — Atlas Couscous",
+    "metaDescription": "Explore the Atlas Couscous range of couscous varieties, grain sizes, and packaging formats.",
+    "kicker": "Couscous division",
+    "title": "Couscous Collection",
+    "subtitle": "Varieties, grain sizes, and packaging formats structured for retail distribution and commercial foodservice.",
+    "overviewTitle": "Grain sizes and cereal profiles",
+    "overviewBody": "Every product page is prepared to receive exact grain-size classifications, ingredients, steaming instructions, and verified packaging formats."
+  },
+  "productDetail": {
+    "categoryLabel": "Category",
+    "subCategoryLabel": "Type",
+    "referenceLabel": "Product reference",
+    "barcodeLabel": "Barcode",
+    "specsTitle": "Product specifications & technical sheet",
+    "specs": {
+      "grainOrCut": "Grain size / Cut profile",
+      "ingredients": "Ingredients",
+      "nutrition": "Nutritional information",
+      "packaging": "Packaging sizes",
+      "cooking": "Cooking instructions",
+      "storage": "Storage instructions",
+      "reference": "Internal reference",
+      "barcode": "Barcode (EAN)"
+    },
+    "enquiryTitle": "Interested in this reference?",
+    "enquiryBody": "Contact our commercial team for the verified technical sheet, available packaging formats, and wholesale conditions.",
+    "relatedTitle": "Related products in this collection",
+    "packagingNote": "Editorial reference imagery. Official Atlas Couscous packaging photographs will be connected through Cloudinary without altering product appearance."
+  },
+  "factoryPage": {
+    "metaTitle": "Factory & Production — Atlas Couscous",
+    "metaDescription": "Overview of industrial manufacturing facilities, production stages, technology, and packaging at Atlas Couscous.",
+    "kicker": "Industrial capability",
+    "title": "Factory & Production",
+    "subtitle": "A structured presentation of the manufacturing stages behind our pasta and couscous lines.",
+    "introTitle": "Dedicated food manufacturing infrastructure",
+    "introBody": "This page introduces the production facility, manufacturing workflows, equipment standards, and packaging process at Atlas Couscous. Verified plant specifications and official photographs will be inserted once provided.",
+    "processTitle": "Core production stages",
+    "steps": [
+      {
+        "number": "01",
+        "title": "Intake & selection",
+        "body": "Receiving of raw material deliveries, documentation review, and controlled dry storage."
+      },
+      {
+        "number": "02",
+        "title": "Formulation & mixing",
+        "body": "Controlled batching according to specifications defined for each pasta or couscous line."
+      },
+      {
+        "number": "03",
+        "title": "Extrusion or rolling",
+        "body": "Precision shaping of pasta varieties and granulation/sizing for couscous grain profiles."
+      },
+      {
+        "number": "04",
+        "title": "Drying & stabilization",
+        "body": "Managed drying cycles designed to preserve shelf stability and structural consistency."
+      },
+      {
+        "number": "05",
+        "title": "Packaging & dispatch",
+        "body": "Automated bagging, weight checks, batch marking for traceability, and pallet preparation."
+      }
+    ],
+    "specsTitle": "Facility specifications (to be provided)",
+    "specs": [
+      { "label": "Factory location", "value": "To be provided" },
+      { "label": "Industrial footprint", "value": "To be provided" },
+      { "label": "Pasta production lines", "value": "To be provided" },
+      { "label": "Couscous production lines", "value": "To be provided" },
+      { "label": "Annual capacity", "value": "To be provided" },
+      { "label": "Packaging formats", "value": "To be provided" }
+    ]
+  },
+  "qualityPage": {
+    "metaTitle": "Quality & Food Safety — Atlas Couscous",
+    "metaDescription": "Overview of raw material selection, quality control, hygiene, food safety, and traceability at Atlas Couscous.",
+    "kicker": "Standards & compliance",
+    "title": "Quality & Food Safety",
+    "subtitle": "A structured framework spanning raw material intake, workplace hygiene, food safety controls, and full lot traceability.",
+    "pillars": [
+      {
+        "number": "01",
+        "title": "Raw material selection",
+        "body": "Incoming acceptance criteria and lot verification prior to production release. Official parameters to be provided."
+      },
+      {
+        "number": "02",
+        "title": "Quality control",
+        "body": "Physical, visual, and documentary checks performed at defined stages of manufacturing. Verified protocols to be provided."
+      },
+      {
+        "number": "03",
+        "title": "Hygiene procedures",
+        "body": "Structured sanitation schedules, good manufacturing practices, and production area controls."
+      },
+      {
+        "number": "04",
+        "title": "Food safety",
+        "body": "Preventive risk controls applied across dry cereal processing and finished goods packaging."
+      },
+      {
+        "number": "05",
+        "title": "Product traceability",
+        "body": "Lot identification maintained from raw material receipt through finished goods dispatch."
+      }
+    ],
+    "certsTitle": "Certifications & standards",
+    "certsBody": "In keeping with strict accuracy, no certification or compliance mark is displayed until officially supplied and verified by the company.",
+    "certsSlots": [
+      { "title": "Quality management certification", "status": "Pending official documentation" },
+      { "title": "Food safety certification", "status": "Pending official documentation" },
+      { "title": "Regulatory approvals", "status": "Pending official documentation" }
+    ]
+  },
+  "recipesPage": {
+    "metaTitle": "Recipes & Inspiration — Atlas Couscous",
+    "metaDescription": "Mediterranean pasta and couscous recipe ideas showcasing dry pasta and couscous versatility.",
+    "kicker": "Culinary inspiration",
+    "title": "Recipes & Inspiration",
+    "subtitle": "Thoughtful, approachable dishes highlighting our pasta and couscous collections.",
+    "filterAll": "All recipes",
+    "filterPasta": "Pasta",
+    "filterCouscous": "Couscous",
+    "prepLabel": "Prep time",
+    "cookLabel": "Cook time",
+    "servingsLabel": "Servings",
+    "ingredientsTitle": "Ingredients",
+    "stepsTitle": "Preparation",
+    "pairedProductTitle": "Paired catalogue product"
+  },
+  "distributorsPage": {
+    "metaTitle": "Become a Distributor — Atlas Couscous",
+    "metaDescription": "Partner with Atlas Couscous for regional distribution, wholesale supply, and international export enquiries.",
+    "kicker": "Commercial partnerships",
+    "title": "Become a Distributor",
+    "subtitle": "Expand your pasta and couscous portfolio alongside a manufacturer committed to lasting partnerships.",
+    "benefitsTitle": "Partnership opportunities",
+    "benefits": [
+      {
+        "number": "01",
+        "title": "Regional & national distribution",
+        "body": "Structured collaboration for introducing our product lines across your retail distribution networks."
+      },
+      {
+        "number": "02",
+        "title": "Wholesale supply",
+        "body": "Commercial enquiries tailored to wholesalers, buying groups, and foodservice distributors."
+      },
+      {
+        "number": "03",
+        "title": "Export & international trade",
+        "body": "Discussions covering logistics, export documentation, and market requirements for your destination."
+      }
+    ],
+    "formTitle": "Distributor enquiry form"
+  },
+  "contactPage": {
+    "metaTitle": "Contact Us — Atlas Couscous",
+    "metaDescription": "Get in touch with Atlas Couscous for corporate enquiries, product specifications, or commercial partnerships.",
+    "kicker": "Get in touch",
+    "title": "Contact Us",
+    "subtitle": "Reach out for corporate information, product catalogue details, or partnership enquiries.",
+    "infoTitle": "Official contact details (to be provided)",
+    "addressLabel": "Address",
+    "phoneLabel": "Phone",
+    "emailLabel": "Email",
+    "hoursLabel": "Business hours",
+    "formTitle": "Send a message"
+  },
+  "forms": {
+    "fullName": "Full name",
+    "email": "Email address",
+    "phone": "Phone number",
+    "subject": "Subject",
+    "message": "Message",
+    "companyName": "Company name",
+    "contactPerson": "Contact person",
+    "country": "Country",
+    "businessType": "Business type",
+    "businessTypes": {
+      "placeholder": "Select an option",
+      "distributor": "Distributor",
+      "wholesaler": "Wholesaler",
+      "retailer": "Retailer / Chain",
+      "importer": "Importer / Exporter",
+      "foodservice": "Foodservice / Catering",
+      "other": "Other"
+    },
+    "submitContact": "Validate & prepare message",
+    "submitDistributor": "Validate & prepare enquiry",
+    "integrationNoticeTitle": "Form backend integration ready",
+    "integrationNoticeBody": "No external form service is currently connected to this static site. Client-side validation is fully active; add your chosen form endpoint in src/config/site.ts to enable live delivery.",
+    "validation": {
+      "required": "This field is required.",
+      "email": "Please enter a valid email address.",
+      "minMessage": "Please provide more details (at least 10 characters)."
+    },
+    "status": {
+      "pendingBackendTitle": "Validation complete — live sending not configured",
+      "pendingBackendBody": "All fields are valid, but no backend mail service is connected yet. Once an endpoint is added in src/config/site.ts, submissions will be delivered directly.",
+      "successTitle": "Message sent",
+      "successBody": "Your enquiry has been received. Thank you for contacting Atlas Couscous.",
+      "errorTitle": "Submission failed",
+      "errorBody": "Something went wrong while submitting your enquiry. Please try again later."
+    }
+  },
+  "privacyPage": {
+    "metaTitle": "Privacy Policy — Atlas Couscous",
+    "metaDescription": "Privacy policy template and data handling information for the Atlas Couscous website.",
+    "kicker": "Legal notice",
+    "title": "Privacy Policy",
+    "body": "This privacy policy placeholder should be completed with the exact legal entity name of Atlas Couscous, the data controller address, retention periods for contact and distributor form submissions, and applicable data-protection rights."
+  },
+  "footer": {
+    "description": "Industrial pasta and couscous manufacturing. Product catalogue, quality standards, and B2B partnerships.",
+    "navigation": "Navigation",
+    "collections": "Collections",
+    "contact": "Contact",
+    "followUs": "Social channels",
+    "socialPending": "Official links to be provided",
+    "privacy": "Privacy Policy",
+    "rights": "All rights reserved."
+  }
+}

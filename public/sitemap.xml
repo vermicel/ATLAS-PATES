@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Replace https://example.com with your live custom domain or GitHub Pages URL before publishing -->
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://example.com/#/</loc></url>
+  <url><loc>https://example.com/#/about</loc></url>
+  <url><loc>https://example.com/#/products</loc></url>
+  <url><loc>https://example.com/#/pasta</loc></url>
+  <url><loc>https://example.com/#/couscous</loc></url>
+  <url><loc>https://example.com/#/factory</loc></url>
+  <url><loc>https://example.com/#/quality</loc></url>
+  <url><loc>https://example.com/#/recipes</loc></url>
+  <url><loc>https://example.com/#/distributors</loc></url>
+  <url><loc>https://example.com/#/contact</loc></url>
+  <url><loc>https://example.com/#/privacy</loc></url>
+</urlset>
