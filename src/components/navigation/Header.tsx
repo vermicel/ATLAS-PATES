@@ -61,8 +61,159 @@ export function Header() {
         <Link
           to="/"
           aria-label="Atlas Couscous"
-          className="inline-flex items-center whitespace-nowrap shrink-0"
+          className="inline-flex items-center gap-2.5 whitespace-nowrap shrink-0"
         >
+          <svg
+            viewBox="0 0 32 32"
+            fill="none"
+            xmlns="http://www.w3.org/2000/svg"
+            aria-hidden="true"
+            className="h-6 w-6 md:h-[26px] md:w-[26px] shrink-0"
+          >
+            {/* Left arched wheat stalk */}
+            <path
+              d="M15.5 28.5C13.8 21.8 11.2 14.5 9.6 6.2"
+              stroke="#263E2B"
+              strokeWidth="1.25"
+              strokeLinecap="round"
+            />
+            <ellipse
+              cx="8.6"
+              cy="10.2"
+              rx="1.6"
+              ry="3.1"
+              transform="rotate(-38 8.6 10.2)"
+              fill="#E9C879"
+              stroke="#263E2B"
+              strokeWidth="0.9"
+            />
+            <ellipse
+              cx="12.6"
+              cy="9.2"
+              rx="1.5"
+              ry="2.9"
+              transform="rotate(24 12.6 9.2)"
+              fill="#E9C879"
+              stroke="#263E2B"
+              strokeWidth="0.9"
+            />
+            <ellipse
+              cx="9.8"
+              cy="15.3"
+              rx="1.65"
+              ry="3.2"
+              transform="rotate(-40 9.8 15.3)"
+              fill="#E9C879"
+              stroke="#263E2B"
+              strokeWidth="0.9"
+            />
+            <ellipse
+              cx="13.8"
+              cy="14.2"
+              rx="1.55"
+              ry="3"
+              transform="rotate(22 13.8 14.2)"
+              fill="#E9C879"
+              stroke="#263E2B"
+              strokeWidth="0.9"
+            />
+            <ellipse
+              cx="11.4"
+              cy="20.4"
+              rx="1.55"
+              ry="3"
+              transform="rotate(-42 11.4 20.4)"
+              fill="#E9C879"
+              stroke="#263E2B"
+              strokeWidth="0.9"
+            />
+            <ellipse
+              cx="15"
+              cy="19.3"
+              rx="1.45"
+              ry="2.75"
+              transform="rotate(20 15 19.3)"
+              fill="#E9C879"
+              stroke="#263E2B"
+              strokeWidth="0.9"
+            />
+
+            {/* Right arched wheat stalk */}
+            <path
+              d="M16.5 28.5C18.2 21.8 20.8 14.5 22.4 6.2"
+              stroke="#263E2B"
+              strokeWidth="1.25"
+              strokeLinecap="round"
+            />
+            <ellipse
+              cx="23.4"
+              cy="10.2"
+              rx="1.6"
+              ry="3.1"
+              transform="rotate(38 23.4 10.2)"
+              fill="#E9C879"
+              stroke="#263E2B"
+              strokeWidth="0.9"
+            />
+            <ellipse
+              cx="19.4"
+              cy="9.2"
+              rx="1.5"
+              ry="2.9"
+              transform="rotate(-24 19.4 9.2)"
+              fill="#E9C879"
+              stroke="#263E2B"
+              strokeWidth="0.9"
+            />
+            <ellipse
+              cx="22.2"
+              cy="15.3"
+              rx="1.65"
+              ry="3.2"
+              transform="rotate(40 22.2 15.3)"
+              fill="#E9C879"
+              stroke="#263E2B"
+              strokeWidth="0.9"
+            />
+            <ellipse
+              cx="18.2"
+              cy="14.2"
+              rx="1.55"
+              ry="3"
+              transform="rotate(-22 18.2 14.2)"
+              fill="#E9C879"
+              stroke="#263E2B"
+              strokeWidth="0.9"
+            />
+            <ellipse
+              cx="20.6"
+              cy="20.4"
+              rx="1.55"
+              ry="3"
+              transform="rotate(42 20.6 20.4)"
+              fill="#E9C879"
+              stroke="#263E2B"
+              strokeWidth="0.9"
+            />
+            <ellipse
+              cx="17"
+              cy="19.3"
+              rx="1.45"
+              ry="2.75"
+              transform="rotate(-20 17 19.3)"
+              fill="#E9C879"
+              stroke="#263E2B"
+              strokeWidth="0.9"
+            />
+
+            {/* Top delicate awns */}
+            <path
+              d="M9.6 6.2L8.4 2.8M22.4 6.2L23.6 2.8"
+              stroke="#263E2B"
+              strokeWidth="1.05"
+              strokeLinecap="round"
+            />
+          </svg>
           <BrandMark tone="dark" />
         </Link>
 
