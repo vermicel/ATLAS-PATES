@@ -34,9 +34,9 @@ jobs:
       - name: Install dependencies
         run: |
           if [ -f package-lock.json ]; then
-            npm ci
+            npm ci --legacy-peer-deps
           else
-            npm install --no-audit --no-fund
+            npm install --legacy-peer-deps --no-audit --no-fund
           fi
 
       - name: Build production bundle
@@ -51,11 +51,11 @@ jobs:
           if [ -n "$CUSTOM_BASE" ]; then
             BASE="$CUSTOM_BASE"
           elif [ -n "$PAGES_BASE" ]; then
-            BASE="${PAGES_BASE}/"
+            BASE="$PAGES_BASE"
           else
             BASE="/"
           fi
-          # Collapse accidental double slash (e.g. "//" -> "/")
+          BASE="${BASE%/}/"
           BASE="$(echo "$BASE" | sed 's|//\+|/|g')"
           echo "Building with VITE_BASE_PATH=$BASE"
           VITE_BASE_PATH="$BASE" npm run build
