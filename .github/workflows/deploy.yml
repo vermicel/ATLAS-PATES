@@ -58,7 +58,7 @@ jobs:
           BASE="${BASE%/}/"
           BASE="$(echo "$BASE" | sed 's|//\+|/|g')"
           echo "Building with VITE_BASE_PATH=$BASE"
-          VITE_BASE_PATH="$BASE" npm run build
+          NODE_ENV=production VITE_BASE_PATH="$BASE" npm run build
           # Ensure SPA fallback and bypass Jekyll on GitHub Pages
           cp dist/index.html dist/404.html
           touch dist/.nojekyll
